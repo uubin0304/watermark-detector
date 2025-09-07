@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatGPT 워터마크 감지 및 제거 도구</title>
+    <meta name="description" content="AI가 생성한 텍스트 속 보이지 않는 워터마크를 감지하고 제거하는 도구">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>ChatGPT 텍스트 워터마크 제거 도구</h1>
+        <p class="subtitle">LLM으로 생성한 텍스트에 포함된 워터마크를 감지하고 제거하는 도구입니다</p>
+      
+        <div class="main-panel">
+            <textarea id="content-input" placeholder="워터마크가 있는 텍스트를 여기에 붙여넣으세요..."></textarea>
+            
+            <div class="button-group">
+                <button id="detect-button">워터마크 감지</button>
+                <button id="remove-button">워터마크 제거</button>
+            </div>
+        </div>
+      
+        <div id="detection-result" class="result-panel"></div>
+        <div id="removal-result" class="result-panel"></div>
+
+        <div class="info-section">
+            <h2>사용 방법</h2>
+            <ol>
+                <li><strong>텍스트 입력:</strong> 워터마크가 있는지 확인하고 싶은 텍스트를 입력창에 붙여넣습니다.</li>
+                <li><strong>워터마크 감지:</strong> '워터마크 감지' 버튼을 클릭하여 텍스트 내 워터마크를 찾습니다.</li>
+                <li><strong>워터마크 제거:</strong> '워터마크 제거' 버튼을 클릭하여 감지된 워터마크를 제거합니다.</li>
+                <li><strong>결과 복사:</strong> '결과 복사' 버튼을 클릭하여 정리된 텍스트를 복사합니다.</li>
+            </ol>
+
+            <h3>워터마크 종류</h3>
+            <ul>
+                <li><strong>제로 너비 문자:</strong> 화면에 표시되지 않는 공백이나 제어 문자</li>
+                <li><strong>특수 공백:</strong> 일반 공백처럼 보이지만 다른 코드를 가진 특수 유니코드 문자</li>
+                <li><strong>이모지 변형 선택자:</strong> 이모지 뒤에 붙어 변형을 주는 특수 문자</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
